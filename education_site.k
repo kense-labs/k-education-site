@@ -1,7 +1,7 @@
 namespace education_site;
 
 import std;
-import .internal.core;
+import .internal.education_site_core;
 
 struct SiteBuild {
     ok:             bool = false,
@@ -22,5 +22,5 @@ fn generate_site(pages: i64, broken_links: i64, failed_examples: i64) -> SiteBui
     if broken_links > 0 || failed_examples > 0 {
         return SiteBuild { ok: false, rc: 2, .. };
     }
-    return SiteBuild { ok: true, rc: 0, artifact_files: core::calc_assets(pages) };
+    return SiteBuild { ok: true, rc: 0, artifact_files: education_site_core::calc_assets(pages) };
 }
