@@ -1,6 +1,6 @@
 # k-education-site
 
-K1972 · 静态文档站点生成 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1972 · 静态文档站点生成 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 静态文档站点构建门禁，要求至少 1 篇页面且死链数为 0、失败示例数为 0 方允许产出发布站点。
 
@@ -11,7 +11,7 @@ K1972 · 静态文档站点生成 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE)
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import education_site;`：
 
 ```sh
-k add kense-labs/k-education-site --version "^0.1.0"
+k add kense-labs/k-education-site --version "^0.1.1"
 k lock
 k audit
 ```
