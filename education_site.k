@@ -9,13 +9,13 @@ struct SiteBuild {
     artifact_files: i64  = 0,
 }
 
-fn site_diagnostic(rc: i64) -> const u8[:] {
+inline fn site_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "empty_docs_site_or_negative_counts"; }
     return "site_blocked_by_broken_links_or_failed_examples";
 }
 
-fn generate_site(pages: i64, broken_links: i64, failed_examples: i64) -> SiteBuild {
+inline fn generate_site(pages: i64, broken_links: i64, failed_examples: i64) -> SiteBuild {
     if pages <= 0 || broken_links < 0 || failed_examples < 0 {
         return SiteBuild { ok: false, rc: 1, .. };
     }
